@@ -70,7 +70,7 @@ const [StoreProvider, useStore] = state(() => {
   const [isLightOn, setIsLightOn] = useState(false)
 
   useEvent({
-    lightSwitchPressed: useSideEffect( () => setIsLightOn(value => !value) )
+    lightSwitchPressed: useSideEffect(() => setIsLightOn(value => !value), 'toggleLight')
   })
 
   return {
