@@ -59,6 +59,7 @@ const [StoreProvider, useStore] = state(() => {
 ```
 
 which is resulting in:
+
 <img width="373" alt="image" src="https://user-images.githubusercontent.com/1496580/167521356-f97aed38-9660-4f06-951d-542b05d13db2.png">
 
 ## Interloping with @bit-about/event
