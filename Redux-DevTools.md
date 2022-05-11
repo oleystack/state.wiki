@@ -18,7 +18,7 @@ It basically works out of the box and has the following features:
 - [x] Commiting action from devTools
 
 ## Recording side-effects 
-> Side effects are unexpected, often internal, state changes or refreshes. It can be triggered by ending some asynchronous job (API call) or catching some event (for example from `@bit-about/event`).
+> Side effects are unexpected, often internal, state changes or refreshes. They can be triggered by ending some asynchronous job (API call) or catching some event (for example from `@bit-about/event`).
 
 You can wrap your side-effects functions into the `useSideEffect`, to make the state change expected and followable in dev tools.
 ```jsx
